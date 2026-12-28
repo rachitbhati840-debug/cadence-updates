@@ -1,5 +1,9 @@
 <div align="center">
+  <img src="banner.png" alt="Cadence Banner" width="100%" />
+</div>
 
+<div align="center">
+  
 # 🎵 Cadence
 
 **A modern desktop music player with bit-perfect FLAC audio, merged UI, and built-in online updates.**
