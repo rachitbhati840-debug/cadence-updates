@@ -1,11 +1,11 @@
 {
     "version":  "1.0.1",
     "notes":  "- Bit-perfect local FLAC WASAPI output\n- Standalone Cadence branding\n- Automatic startup update check",
-    "pub_date":  "2026-12-28T12:52:40Z",
+    "pub_date":  "2026-12-28T12:53:12Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScGd4SnowNmdMdTVtVVk2VjE4VUdNL29ka2hkb0lVWHNuT0lCR3A2aVJUN0JXMTI2WUV1Nk9YU1RmNGNTMlNNSzNzUS82V3o1VDdCekNJbTZ0UCtHWU16MWZpMzhJdndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYyMzU3CWZpbGU6Q2FkZW5jZV8xLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEKY0pBQ2pmTzkrVmVIbVBiRnBaLzZtSmovcmNQRUtsc0k0QlZUM1gvRjZpNzEvaVBvS2s2VlNSRHkyQThLSDdReHR6U0xidFRKcGY2TEtBUTZzWnIyQ3c9PQo=",
-                                             "url":  null
+                                             "url":  "https://github.com/rachitbhati840-debug/cadence-updates/releases/download/v1.0.1/Cadence_1.0.1_x64-setup.exe"
                                          }
                   }
 }
