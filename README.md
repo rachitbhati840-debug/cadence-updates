@@ -1,8 +1,5 @@
-<div align="center">
+<<div align="center">
   <img src="banner.png" alt="Cadence Banner" width="100%" />
-</div>
-
-<div align="center">
   
 # 🎵 Cadence
 
