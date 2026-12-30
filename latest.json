@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.3",
-    "notes":  "- Removed Flip Music resolver and UI cleanly\n- Preserved standard Addon sources, bit-perfect local WASAPI FLAC playback, and automatic updates",
-    "pub_date":  "2026-12-28T17:30:53Z",
+    "version":  "1.0.4",
+    "notes":  "- Stabilized YouTube stream probing (validates all fast clients and prefers \u003e=96 kbps audio)\n- Improved mpv network resilience on TCP resets (auto-reconnect and expanded demuxer buffer)\n- Added JioSaavn 320 kbps rendition verification and Data Saver isolation\n- Added per-addon Key controls in Settings and multi-key support",
+    "pub_date":  "2026-12-30T09:00:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScGd4SnowNmdMdXpmQmFxOENmdzRKdUNDRlNEaWh5SVJZSUNyNnlUaERZZGZxQ3l5VW1hT1dXbm1QNmhFYW5qYTk3OWVTV01ZRUpDd24wanBhYkNJby93bjZia3RFemdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc5MDE4CWZpbGU6Q2FkZW5jZV8xLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMKeW9oQThNVVR3cyt5OWFwNGUvc2UxUGQvbGl2bTYzWGtYRzdQRjRKS0Zibm01WlY1Z0VuL2FYYkdRZmtTOTlDOE1iVzFXM0ZQMDJmQnJzTW04dE4xREE9PQo=",
-                                             "url":  "https://github.com/rachitbhati840-debug/cadence-updates/releases/download/v1.0.3/Cadence_1.0.3_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScGd4SnowNmdMdXk0aDdpN280blQxSWxBTnFvbFhnYWhidnZJejJrY0w2bUFCVTZFUWs0QTF3TVZtaGlzVitlOHVGanlZMEJPbjQ4VUlKMWtzUDY1Yk91VGF5UEtWRVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIxMTQ4CWZpbGU6Q2FkZW5jZV8xLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQKV3RlQVFPUEZPQ2lDK201Q3ZLaG10Sy96aFMzMHNVbUtYaWg3a0sxU2ZpMk91ZkZpOGJQY1gzck5RUW9CcWZaczFSRzBJYWZwMU5FMUNid2xCQldvQ2c9PQo=",
+                                             "url":  "https://github.com/rachitbhati840-debug/cadence-updates/releases/download/v1.0.4/Cadence_1.0.4_x64-setup.exe"
                                          }
                   }
 }
